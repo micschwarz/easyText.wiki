@@ -1,0 +1,1 @@
+* [Downloads](https://github.com/micschwarz/easyText/releases)
